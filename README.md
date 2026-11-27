@@ -1,5 +1,7 @@
 # GTST
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/gtst/).
+
 [GTST](ProjectGtst.htm) ('Game Theory ServerT') is an open source
 program for performing game theory experiments. When
 [GTST](ProjectGtst.htm) is started on a server, both administrators and
