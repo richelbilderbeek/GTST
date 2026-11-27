@@ -1,8 +1,8 @@
 # GTST
 
-[![codecov](https://codecov.io/gh/richelbilderbeek/gtst/branch/main/graph/badge.svg)](https://codecov.io/gh/richelbilderbeek/gtst)
+[![codecov](https://codecov.io/gh/richelbilderbeek/GTST/branch/main/graph/badge.svg)](https://codecov.io/gh/richelbilderbeek/GTST)
 
-[Go to the nicely rendered website](https://richelbilderbeek.github.io/gtst/).
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/GTST/).
 
 [GTST](ProjectGtst.htm) ('Game Theory ServerT') is an open source
 program for performing game theory experiments. When

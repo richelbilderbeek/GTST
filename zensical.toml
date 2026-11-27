@@ -1,7 +1,7 @@
 [project]
 site_name = "GTST"
-site_url = "https://richelbilderbeek.github.io/gtst/"
-repo_url = "https://github.com/richelbilderbeek/gtst"
+site_url = "https://richelbilderbeek.github.io/GTST/"
+repo_url = "https://github.com/richelbilderbeek/GTST"
 edit_uri = "blob/main/docs/"
 
 nav = [
