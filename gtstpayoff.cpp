@@ -21,6 +21,7 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
 #include <cassert>
 #include <iostream>
 #include <sstream>
+#include <boost/logic/tribool_io.hpp>
 
 #include "gtstpayoff.h"
 //#include "trace.h"

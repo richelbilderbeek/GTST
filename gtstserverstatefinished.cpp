@@ -22,6 +22,8 @@ along with this program. If not, see <http://www.gnu.org/licenses/>.
 #pragma GCC diagnostic ignored "-Weffc++"
 #pragma GCC diagnostic ignored "-Wunused-but-set-parameter"
 #pragma GCC diagnostic ignored "-Wunused-local-typedefs"
+#include <ostream>
+#include <fstream>
 #include <boost/numeric/conversion/bounds.hpp>
 
 #include "gtstall_parameters.h"

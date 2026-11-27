@@ -1,23 +1,35 @@
 #!/bin/bash
-
+#
+# Downloads the other GitHub repositories GTST depends on,
+# next to this repository.
+#
+# GTST uses Wt 3. RibiClasses and Hometrainer have moved on since
+# (to Wt 4 and to no Wt at all), so these are pinned to the
+# last versions that GTST works with.
+#
 cd ..
 
-if [ ! -d DotMatrix ]; then
-  git clone https://github.com/richelbilderbeek/DotMatrix
-fi
+for repo in DotMatrix plane RibiLibraries
+do
+  if [ ! -d "${repo}" ]; then
+    git clone --depth 1 "https://github.com/richelbilderbeek/${repo}"
+  fi
+done
 
-if [ ! -d Hometrainer ]; then
-  git clone https://github.com/richelbilderbeek/Hometrainer
-fi
+# Clone a repository at a specific commit
+clone_at_commit() {
+  local repo=$1
+  local commit=$2
+  if [ ! -d "${repo}" ]; then
+    git init --quiet "${repo}"
+    git -C "${repo}" remote add origin "https://github.com/richelbilderbeek/${repo}"
+  fi
+  git -C "${repo}" fetch --quiet --depth 1 origin "${commit}"
+  git -C "${repo}" checkout --quiet "${commit}"
+}
 
-if [ ! -d plane ]; then
-  git clone https://github.com/richelbilderbeek/plane
-fi
+# RibiClasses before its Wt classes moved to Wt 4 ('Use Bionic and C++17')
+clone_at_commit RibiClasses 2744d13b69485f8cb563424107127ec0f19a0e6b
 
-if [ ! -d RibiClasses ]; then
-  git clone https://github.com/richelbilderbeek/RibiClasses
-fi
-
-if [ ! -d RibiLibraries ]; then
-  git clone https://github.com/richelbilderbeek/RibiLibraries
-fi
+# Hometrainer before it removed its Wt website
+clone_at_commit Hometrainer 7f75d5418c71a380e1bd5462ec9ad0a945ba76ab
