@@ -9,5 +9,4 @@ GTST is one of [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/t
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/GTST)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
