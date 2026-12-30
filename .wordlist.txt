@@ -13,3 +13,8 @@ Slechte
 Tijden
 th
 codecov
+CI
+GoatCounter
+Zensical
+ID
+GPL
